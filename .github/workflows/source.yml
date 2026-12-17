@@ -1,14 +1,15 @@
 name: SideStore source
 
-# Writes the SideStore source and the Mac update feed to GitHub Pages from the published
-# releases. The release workflow calls it after each release; a change to the source's text or
-# images runs it alone, so the page updates without a new build.
+# Writes loge's GitHub Pages site (https://polygonbook.github.io/loge/): the project page from
+# web/, plus the SideStore source and the Mac update feed from the published releases. The
+# release workflow calls it after each release; a change to the page or the source's text runs
+# it alone, so the site updates without a new build.
 on:
   push:
     branches: [main]
     paths:
       - Tools/sidestore-source.py
-      - web/images/**
+      - web/**
       - App/Assets.xcassets/AppIcon.appiconset/icon-1024.png
       - .github/workflows/source.yml
   workflow_call:
@@ -39,14 +40,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p site/images
+          mkdir -p site
+          # web/ links from the domain root; Pages serves this site under /loge/.
+          cp -R web/. site/
+          find site -name '*.html' -exec sed -i -E 's#(href|src)="/#\1="/loge/#g' {} +
+          sed -i -E 's#url\("/#url("/loge/#g' site/style.css
           # The latest release's published bytes, so rerunning an older release can't roll the feed back.
           gh release download --pattern appcast.xml --dir site --clobber
           cp App/Assets.xcassets/AppIcon.appiconset/icon-1024.png site/icon.png
-          cp web/images/*.jpg site/images/
           gh api "repos/$GITHUB_REPOSITORY/releases" --paginate --slurp | jq 'add' > releases.json
-          # Pages is served on the account's custom domain; github.io redirects there over plain HTTP.
-          python3 Tools/sidestore-source.py releases.json https://tjh.li/loge > site/source.json
+          python3 Tools/sidestore-source.py releases.json https://polygonbook.github.io/loge > site/source.json
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

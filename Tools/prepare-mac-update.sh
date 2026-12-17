@@ -18,7 +18,7 @@ cp "$notes" "$out/loge-macOS.md"
 rm -f "$out/appcast.xml"
 printf '%s' "$SPARKLE_PRIVATE_KEY" | "$tools/generate_appcast" \
     --ed-key-file - --maximum-deltas 0 --embed-release-notes \
-    --download-url-prefix "https://github.com/timhlzwrt/loge/releases/download/$tag/" \
+    --download-url-prefix "https://github.com/polygonbook/loge/releases/download/$tag/" \
     "$out"
 # generate_appcast can warn about a mismatched key without failing. Never publish
 # a feed that has no signed archive, or points at a different build's asset.
@@ -39,7 +39,7 @@ if enclosure is None or len(base64.b64decode(enclosure.get(namespace + 'edSignat
     sys.exit('The Mac archive is unsigned. Check SPARKLE_PRIVATE_KEY matches SUPublicEDKey.')
 if item.findtext(namespace + 'version') != tag.removeprefix('build-'):
     sys.exit('The Mac app build number does not match the release tag.')
-expected_url = f'https://github.com/timhlzwrt/loge/releases/download/{tag}/loge-macOS.dmg'
+expected_url = f'https://github.com/polygonbook/loge/releases/download/{tag}/loge-macOS.dmg'
 if enclosure.get('url') != expected_url or enclosure.get('length') != str((out / 'loge-macOS.dmg').stat().st_size):
     sys.exit('The Mac feed does not match the release archive.')
 PY

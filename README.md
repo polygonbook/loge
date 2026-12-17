@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/timhlzwrt/loge/releases/latest"><strong>Download</strong></a> ·
+  <a href="https://github.com/polygonbook/loge/releases/latest"><strong>Download</strong></a> ·
   <a href="docs/INSTALLATION.md">Install</a> ·
   <a href="ROADMAP.md">Roadmap</a> ·
   <a href="CONTRIBUTING.md">Contribute</a>

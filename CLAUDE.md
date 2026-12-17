@@ -49,9 +49,10 @@ features, proposals, scope). History of individual changes is in git and the PRs
   white-track switches (`SettingsPage`, `SettingsToggleStyle`). "Settings read as sentences" switches
   this device to the plain list of the same. About (version, build commit, credits) and Data
   Sources, which holds all attribution rather than putting it under artwork.
-- `web/` — the project page for loge.tjh.li: static HTML/CSS in tjh.li's design, no scripts
-  or build step; `web/images` also serves the README and SideStore source. Cloudflare Pages
-  (project `loge`), deployed by `.github/workflows/web.yml` when `web/` changes on main.
+- `web/` — the project page: static HTML/CSS, no scripts or build step, written with
+  root-relative links; `web/images` also serves the README and SideStore source. Published
+  under `https://polygonbook.github.io/loge/` by `.github/workflows/source.yml`, which
+  prefixes those links with `/loge/`.
 - `Tools/sync-gateway` — self-hostable account sync (gateway in front of a private CouchDB,
   local admin page); see docs/SYNC.md. Personal infrastructure lives in a separate private repo.
 - `Tools/install.sh` — the one install script: Release of origin/main (own checkout in
@@ -64,7 +65,7 @@ features, proposals, scope). History of individual changes is in git and the PRs
 - `Vendor/MPVKit/` — MPVKit's LGPL product with a patched `Libmpv.xcframework.zip` that adds
   `vo=avfoundation` (an `AVSampleBufferDisplayLayer`, for Picture in Picture and HDR). Rebuild
   with `rebuild-libmpv.sh`; see its README.
-- Mac updates use Sparkle (feed `https://tjh.li/loge/appcast.xml`); signing keys and
+- Mac updates use Sparkle (feed `https://polygonbook.github.io/loge/appcast.xml`); signing keys and
   certificates are Actions secrets, see docs/MAC_UPDATES.md.
 - `.github/workflows/ci.yml` — pull requests: Core tests and warning-free builds for all three.
 - `.github/workflows/release.yml` — each push to main that changes what goes into the builds
@@ -72,8 +73,8 @@ features, proposals, scope). History of individual changes is in git and the PRs
   platforms, then unsigned iOS/tvOS `.ipa` files and a self-signed Mac `.dmg`
   (`Tools/build-dmg.sh`, not notarized) as release `build-<commit count>`. Run by hand on
   another branch, it builds and signs without publishing.
-- `.github/workflows/source.yml` — writes the GitHub Pages site at `https://tjh.li/loge/`
-  (SideStore `source.json` via `Tools/sidestore-source.py`, Mac appcast, icon, screenshots from
+- `.github/workflows/source.yml` — writes the GitHub Pages site at `https://polygonbook.github.io/loge/`
+  (the project page from `web/`, SideStore `source.json` via `Tools/sidestore-source.py`, Mac appcast, icon, screenshots from
   `web/images`) from the published releases; called after each release, and run alone when the
   source script or images change.
 

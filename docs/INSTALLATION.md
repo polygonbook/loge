@@ -5,7 +5,7 @@
 loge isn't in the App Store. You install it yourself with a free Apple ID, which takes about
 15 minutes the first time. You need **iOS/iPadOS 26, tvOS 26 or macOS 26** (Apple silicon).
 
-Only download loge from [GitHub Releases](https://github.com/timhlzwrt/loge/releases) or the
+Only download loge from [GitHub Releases](https://github.com/polygonbook/loge/releases) or the
 SideStore source below.
 
 - [iPhone and iPad with SideStore](#iphone-and-ipad-with-sidestore) (recommended)
@@ -47,7 +47,7 @@ to install SideStore.
 3. Go to **Sources**, tap **+** and add:
 
    ```text
-   https://tjh.li/loge/source.json
+   https://polygonbook.github.io/loge/source.json
    ```
 
 4. Open the loge source and install loge.
@@ -71,7 +71,7 @@ Without SideStore you need the computer every 7 days, and you install updates by
 
 1. Do steps 1.1 and 1.2 and steps 2.1–2.3 above.
 2. Download **`loge-iOS.ipa`** from the
-   [latest release](https://github.com/timhlzwrt/loge/releases/latest) (one file for iPhone
+   [latest release](https://github.com/polygonbook/loge/releases/latest) (one file for iPhone
    and iPad).
 3. In iloader, select your device and import the IPA.
 4. Trust your Apple ID as in step 2.5.
@@ -87,14 +87,14 @@ the app for you) or [Sideloadly](https://sideloadly.io) (Mac or Windows, renew b
 7 days):
 
 1. Download **`loge-tvOS.ipa`** from the
-   [latest release](https://github.com/timhlzwrt/loge/releases/latest), not the iOS file.
+   [latest release](https://github.com/polygonbook/loge/releases/latest), not the iOS file.
 2. Pair the Apple TV with the tool, following its instructions.
 3. Install the IPA with your Apple ID.
 
 ## Mac
 
 1. Download **`loge-macOS.dmg`** from the
-   [latest release](https://github.com/timhlzwrt/loge/releases/latest), open it and drag
+   [latest release](https://github.com/polygonbook/loge/releases/latest), open it and drag
    loge into Applications.
 2. Open loge. macOS refuses the first time because loge isn't notarized by Apple: close the
    message, open **System Settings → Privacy & Security** and choose **Open Anyway**.
@@ -145,6 +145,6 @@ post it in issues or screenshots.
 **Your build number** is in Settings → About (tap the large "loge"). Builds are numbered
 `build-N` on GitHub.
 
-Still stuck? Ask in [Discussions](https://github.com/timhlzwrt/loge/discussions). Found a
-bug? [Report it](https://github.com/timhlzwrt/loge/issues/new/choose) with your device, OS,
+Still stuck? Ask in [Discussions](https://github.com/polygonbook/loge/discussions). Found a
+bug? [Report it](https://github.com/polygonbook/loge/issues/new/choose) with your device, OS,
 build and what happened. Name your addon (or its host), never its full URL.

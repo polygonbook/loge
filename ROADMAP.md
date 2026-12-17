@@ -126,5 +126,5 @@ unchecked feature claim.
 
 Useful contributions include reproducible bugs, focused fixes, and test results
 that identify the **device, OS, build commit and exact scenario**. Propose new
-features through the [issue forms](https://github.com/timhlzwrt/loge/issues/new/choose)
+features through the [issue forms](https://github.com/polygonbook/loge/issues/new/choose)
 before starting a broad implementation. See [Contributing](CONTRIBUTING.md).

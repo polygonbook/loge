@@ -58,14 +58,14 @@ source = {
         "SideStore signs them with your own Apple ID. The Apple TV and Mac builds are on the "
         "releases page."
     ),
-    "website": "https://loge.tjh.li",
+    "website": "https://polygonbook.github.io/loge",
     "iconURL": f"{pages_url}/icon.png",
     "headerURL": f"{pages_url}/images/loge-devices.jpg",
     "tintColor": TINT,
     "apps": [{
         "name": "loge",
         "bundleIdentifier": "li.tjh.loge",
-        "developerName": "Tim Holzwarth",
+        "developerName": "polygonbook",
         "subtitle": "Stremio addons, played with mpv",
         "localizedDescription": (
             "Browse catalogs from your Stremio addons, read details and play streams with mpv. "

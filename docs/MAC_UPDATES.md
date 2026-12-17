@@ -62,7 +62,7 @@ See [Sparkle's signing documentation](https://sparkle-project.org/documentation/
 4. The workflow downloads the latest published appcast into the Pages artifact alongside
    the SideStore source. This preserves matching signatures on workflow reruns,
    even if the release was already published. The updater reads
-   `https://tjh.li/loge/appcast.xml`.
+   `https://polygonbook.github.io/loge/appcast.xml`.
 
 Releases fail early if the signing secret is absent. Publishing does not change
 an already published release. Do not manually edit the generated XML: the feed

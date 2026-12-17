@@ -1,10 +1,8 @@
 /*
-  loge's page is a project page of tjh.li, so it uses that site's system as it
-  is: Mona Sans and IBM Plex Mono, the navy canvas and its light counterpart,
+  loge's page uses one design system: Mona Sans and IBM Plex Mono, the navy canvas and its light counterpart,
   the red accent on the initial, flat panes stepping across a 12-column grid,
   big figures beside them, rows split by rules, grain over everything and the
-  floating bar at the bottom. tjh.li sets theme and accent with a script; this
-  page has none, so it follows the system theme and keeps the red.
+  floating bar at the bottom. The page has no script, so it follows the system theme and keeps the red.
   Fonts are Mona Sans and IBM Plex Mono (SIL OFL 1.1, see fonts/).
 */
 @font-face {
@@ -69,7 +67,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-/* tjh.li's static film grain, above everything, costing one paint. */
+/* A static film grain, above everything, costing one paint. */
 body::after {
   content: "";
   position: fixed;
@@ -198,7 +196,7 @@ code {
   list-style: none;
 }
 
-/* The links of tjh.li's Contact pane: display type that turns accent on hover. */
+/* Contact links: display type that turns accent on hover. */
 .big-link {
   display: inline-flex;
   align-items: baseline;
@@ -299,7 +297,7 @@ code {
   margin-bottom: 1.5rem;
 }
 
-/* A big figure outside the panes, as on tjh.li. */
+/* A big figure outside the panes. */
 .stat {
   width: fit-content;
   max-width: 22rem;
@@ -380,7 +378,7 @@ code {
   color: var(--muted-foreground);
 }
 
-/* Rows like tjh.li's Work list: a rule that fills with the accent on hover. */
+/* Rows split by a rule that fills with the accent on hover. */
 .row {
   position: relative;
   padding: 1.5rem 0;
@@ -617,7 +615,7 @@ code {
 }
 
 /*
-  The panes step across the grid like tjh.li's, so the page zig-zags and the
+  The panes step across the grid, so the page zig-zags and the
   figures and screenshots fill the open side of each row.
 */
 @media (min-width: 768px) {
@@ -686,7 +684,7 @@ code {
 /* ------------------------------------------------------------------ bar */
 
 /*
-  tjh.li's floating bar, under the thumb. Every target is its full height;
+  A floating bar, under the thumb. Every target is its full height;
   without room for the section links they scroll sideways inside it.
 */
 .bar {
@@ -759,7 +757,7 @@ code {
   color: var(--accent);
 }
 
-/* The language switch, as on tjh.li: the short code on phones, the name on wider screens. */
+/* The language switch: the short code on phones, the name on wider screens. */
 .lang-long {
   display: none;
 }

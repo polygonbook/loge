@@ -23,10 +23,10 @@ struct AboutSection: View {
                 #if !os(tvOS)
                 // GitHub answers "identical" when this is main's latest, or lists the commits it's missing.
                 Link("Compare with main on GitHub",
-                     destination: URL(string: "https://github.com/timhlzwrt/loge/compare/\(commit)...main")!)
+                     destination: URL(string: "https://github.com/polygonbook/loge/compare/\(commit)...main")!)
                 #endif
             }
-            LabeledContent("Development", value: "Tim Holzwarth")
+            LabeledContent("Development", value: "polygonbook")
             LabeledContent("Testing", value: "Lenja")
             NavigationLink("Data Sources") { DataSourcesView() }
         }

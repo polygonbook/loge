@@ -30,7 +30,7 @@
 	<key>CFBundleVersion</key>
 	<string>1</string>
 	<key>SUFeedURL</key>
-	<string>https://tjh.li/loge/appcast.xml</string>
+	<string>https://polygonbook.github.io/loge/appcast.xml</string>
 	<key>SUPublicEDKey</key>
 	<string>soQg67Hcc4FdzFXtjN/k8OKntRJSs7SACKnoK/xh7Oc=</string>
 	<key>SURequireSignedFeed</key>

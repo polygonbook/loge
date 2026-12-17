@@ -121,7 +121,7 @@ struct SyncSettingsView: View {
                         }
                     }
                     #if !os(tvOS)
-                    Link("Set up your own server", destination: URL(string: "https://github.com/timhlzwrt/loge/blob/main/docs/SYNC.md")!)
+                    Link("Set up your own server", destination: URL(string: "https://github.com/polygonbook/loge/blob/main/docs/SYNC.md")!)
                     #endif
                 } header: {
                     SettingsHeader("Advanced")

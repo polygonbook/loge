@@ -38,7 +38,7 @@ targets:
           - CFBundleURLName: li.tjh.loge.setup
             CFBundleURLSchemes: [loge]
         # Read by Sparkle on macOS; the other platforms do not link the updater.
-        SUFeedURL: https://tjh.li/loge/appcast.xml
+        SUFeedURL: https://polygonbook.github.io/loge/appcast.xml
         SUPublicEDKey: soQg67Hcc4FdzFXtjN/k8OKntRJSs7SACKnoK/xh7Oc=
         SUVerifyUpdateBeforeExtraction: true
         SURequireSignedFeed: true
